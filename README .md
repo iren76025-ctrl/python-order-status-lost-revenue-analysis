@@ -23,7 +23,7 @@ The project uses a transactional order dataset containing order timestamps, stat
 | `orders1.csv | Order records: `order_id`, `user_id`, `order_date`, `order_status` (`completed`, `cancelled`, `returned`, `shipped`, `processing`), `total_amount` |
 
 
-Open HTML report   https://iren76025-ctrl.github.io/python-order-status-lost-revenue-analysis/
+Open HTML report  
 
 ## Repository Structure
 
