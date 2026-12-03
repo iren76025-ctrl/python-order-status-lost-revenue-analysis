@@ -12,6 +12,8 @@ This project analyzes e-commerce order status distributions, monthly operational
 * **Google Colab / Jupyter Notebook**
 * **GitHub** for project publication and GitHub Pages hosting
 
+Open in Google Colab https://colab.research.google.com/drive/1wdH-4JB5DLz1YobqkKhvDebm5L18dBr7
+
 ## Dataset
 
 The project uses a transactional order dataset containing order timestamps, statuses, and monetary values:
@@ -19,6 +21,9 @@ The project uses a transactional order dataset containing order timestamps, stat
 | File | Description |
 | :--- | :--- |
 | `orders1.csv | Order records: `order_id`, `user_id`, `order_date`, `order_status` (`completed`, `cancelled`, `returned`, `shipped`, `processing`), `total_amount` |
+
+
+Open HTML report 
 
 ## Repository Structure
 
