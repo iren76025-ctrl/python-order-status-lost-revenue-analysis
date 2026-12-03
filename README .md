@@ -18,7 +18,7 @@ The project uses a transactional order dataset containing order timestamps, stat
 
 | File | Description |
 | :--- | :--- |
-| `orders.csv` (or `orders_202611171311.csv`) | Order records: `order_id`, `user_id`, `order_date`, `order_status` (`completed`, `cancelled`, `returned`, `shipped`, `processing`), `total_amount` |
+| `orders1.csv | Order records: `order_id`, `user_id`, `order_date`, `order_status` (`completed`, `cancelled`, `returned`, `shipped`, `processing`), `total_amount` |
 
 ## Repository Structure
 
@@ -26,7 +26,7 @@ The project uses a transactional order dataset containing order timestamps, stat
 order-status-lost-revenue-analysis/
 ├── README.md
 ├── data/
-│   └── orders.csv
+│   └── orders1.csv
 ├── docs/
 │   └── index.html
 └── notebooks/
@@ -73,4 +73,4 @@ Based on the analyzed order data (2024–2025):
 
 * `notebooks/Order_Status_&_Lost_Revenue_Analysis.ipynb` — complete Google Colab notebook with data processing, visualizations, and conclusions
 * `docs/index.html` — consolidated HTML dashboard displaying all 4 key charts
-* `data/orders.csv` — transactional orders dataset
+* `data/orders1.csv` — transactional orders dataset
